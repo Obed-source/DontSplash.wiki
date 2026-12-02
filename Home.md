@@ -1,26 +1,26 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Obed-source/DontSplash/main/docs/images/banner_es.png" alt="DontSplash"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Obed-source/DontSplash/main/docs/images/banner_en.png" alt="DontSplash"></p>
 
-# Wiki de DontSplash
+# DontSplash Wiki
 
-Parkour sobre agua inspirado en el juego DontSplash de Roblox, con una criatura ciega, The Pumpkin, que caza por el ruido. Esta wiki explica cómo instalarlo, cómo crear arenas y qué controla cada archivo de configuración.
+Water parkour inspired by the Roblox game DontSplash, with a blind creature, The Pumpkin, that hunts by sound. This wiki explains how to install it, how to build arenas and what each configuration file controls.
 
-## Empezar
-- [Instalación](Instalacion): requisitos, primer arranque, lobby y sala de espera.
-- [Cómo se juega](Como-se-juega): niveles, ruido, ítems y cómo te atrapan.
-- [Crear arenas](Crear-arenas): el modo creador paso a paso.
+## Getting started
+- [Installation](Installation): requirements, first start, lobby and waiting room.
+- [How to play](How-to-play): levels, noise, items and how you get caught.
+- [Arena setup](Arena-setup): setup mode step by step.
 
-## El juego
-- [La criatura](La-criatura): cómo oye, cómo caza y cómo se ajusta su dificultad.
-- [Plataformas iluminadas](Plataformas-iluminadas): verdaderas, falsas y su ciclo de brillo.
-- [Peligros y ambiente](Peligros): niebla, nubes de sangre, murciélagos, miedo y música.
-- [Partidas](Partidas): crear, unirse, privacidad, dificultades y espectadores.
+## The game
+- [The creature](The-creature): how it hears, how it hunts and how its difficulty is tuned.
+- [Lit platforms](Lit-platforms): true, false and their glow cycle.
+- [Hazards and ambience](Hazards): fog, blood clouds, bats, fear and music.
+- [Matches](Matches): creating, joining, privacy, difficulties and spectators.
 
-## El servidor
-- [Lobby](Lobby): NPCs, hologramas, marcadores, tablist, chat e ítems.
-- [Economía, tienda y cosméticos](Economia-tienda-cosmeticos)
-- [Pack de recursos](Pack-de-recursos): cómo llega el pack a los jugadores.
-- [Configuración](Configuracion): qué contiene cada archivo.
-- [Comandos y permisos](Comandos-y-permisos)
+## The server
+- [Lobby](Lobby): NPCs, holograms, scoreboards, tab list, chat and items.
+- [Economy, shop and cosmetics](Economy-shop-cosmetics)
+- [Resource pack](Resource-pack): how the pack reaches players.
+- [Configuration](Configuration): what each file holds.
+- [Commands and permissions](Commands-and-permissions)
 - [Placeholders](Placeholders)
 
-Soporte: [Discord](https://discord.gg/Gwwqu9c4rz)
+Support: [Discord](https://discord.gg/Gwwqu9c4rz)
