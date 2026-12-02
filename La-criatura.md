@@ -1,8 +1,8 @@
 # La criatura
 
-<img src="https://raw.githubusercontent.com/Obed-source/DontSplash/main/docs/images/creature_es.png" alt="El Cascarón">
+<img src="https://raw.githubusercontent.com/Obed-source/DontSplash/main/docs/images/creature_es.png" alt="The Pumpkin">
 
-**El Cascarón** es ciego: no te ve, te oye. Hay uno por nivel en cada partida. Aparece cuando el primer jugador llega a ese nivel y solo lo ven los jugadores de su partida.
+**The Pumpkin** es ciego: no te ve, te oye. Hay uno por nivel en cada partida. Aparece cuando el primer jugador llega a ese nivel y solo lo ven los jugadores de su partida.
 
 ## Cómo caza
 1. **Deambula** por su zona, siempre a la misma altura: nunca sale del agua.
